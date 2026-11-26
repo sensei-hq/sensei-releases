@@ -20,5 +20,4 @@ version (`sensei --version`) and platform.
 
 ## License
 
-Sensei is proprietary software © Sensei HQ. The binaries here bundle open-source
-components; their licence notices ship inside each release.
+Sensei is proprietary software © Sensei HQ.
